@@ -10,7 +10,7 @@
 
 ## 安装
 
-把 `ronoptimized-0.1.3.jar` 和 Reign of Nether 一起放进 `mods/`。联机时服务端和客户端都要装。
+把 `ronoptimized-0.1.0.jar` 和 Reign of Nether 一起放进 `mods/`。联机时服务端和客户端都要装。
 
 ## 优化内容
 
@@ -30,7 +30,7 @@
 
 ## 当前状态
 
-- Releases 里的 0.1.3 不是用 Gradle 构建的，而是手动编译后按 SRG 映射表重映射的，还没有在真实的 Forge 环境里加载过。
+- Releases 里的 0.1.0 不是用 Gradle 构建的，而是手动编译后按 SRG 映射表重映射的，还没有在真实的 Forge 环境里加载过。
 - 还没有做联机测试和性能测试。
 
 ## 许可证
