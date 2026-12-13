@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="GPL-3.0-only"
+
+[[mods]]
+modId="ronoptimized"
+version="${file.jarVersion}"
+displayName="Reign of Nether Optimized"
+logoFile="ronoptimized.png"
+description='''Unit ID index, building spatial index and delta unit synchronization for Reign of Nether 1.5.2.'''
+
+[[dependencies.ronoptimized]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.ronoptimized]]
+modId="forge"
+mandatory=true
+versionRange="[47,48)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.ronoptimized]]
+modId="reignofnether"
+mandatory=true
+versionRange="[1.5.2]"
+ordering="AFTER"
+side="BOTH"

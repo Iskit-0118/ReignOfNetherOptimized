@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "io.github.ronoptimized.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "BuildingServerIndexMixin",
+    "BuildingUtilsMixin",
+    "PeriodicSyncMixin",
+    "UnitSyncMixin",
+    "WorkerSyncMixin",
+    "InventorySyncMixin",
+    "MatchResetMixin"
+  ],
+  "client": [
+    "UnitClientIndexMixin",
+    "VirtualUnitIndexMixin",
+    "BuildingClientIndexMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
